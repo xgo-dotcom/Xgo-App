@@ -19,6 +19,9 @@ One app that makes all the Xgo products easy to set up and use.
 
 ## What it does
 
+- **New style:** one clean header, big transparent 3D AI-generated icon behind the title writing, spacey 3D icon buttons, smaller clearer font, and a labelled picture-guide diagram to help people understand (educational).
+
+
 - **Home screen** with big buttons for all 22 Xgo AI products, with prices and a short description of each.
 - **Search box** — type "chatbot", "music" or "easy" to find a product fast.
 - **Setup wizard** in 3 easy steps: 1) pick a product, 2) download its zip, 3) follow the setup guide in its README.
@@ -36,7 +39,10 @@ One app that makes all the Xgo products easy to set up and use.
 
 See `SETUP.md` for the full easy setup guide.
 
-## What it does NOT do
+## What it does
+
+- **New style:** one clean header, big transparent 3D AI-generated icon behind the title writing, spacey 3D icon buttons, smaller clearer font, and a labelled picture-guide diagram to help people understand (educational).
+ NOT do
 
 - It is **not a real native app** for iOS, Android or Windows. It is a single-file web app demo (`app.html`).
 - It does **not install anything**, and it does **not connect to any real account** — no Twitch, YouTube, Kick, Discord, Spotify or YouTube account.
